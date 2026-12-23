@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>{{NAME}} · 原站中文翻译</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7fc;color:#172846;font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main{max-width:800px;margin:auto;padding:clamp(24px,6vw,60px) 20px 32px}
+header{display:flex;align-items:center;gap:12px}
+.mark{display:grid;place-items:center;flex:none;width:48px;height:48px;background:#e1ebff;border-radius:14px;color:#184bc1;font-size:24px;font-weight:700}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(21px,4vw,28px);line-height:1.4}
+small,footer{color:#556583;font-size:14px}
+section,details{margin-top:18px;background:#fff;border:1px solid #dbe2ef;border-radius:18px;padding:clamp(18px,4vw,30px)}
+section{margin-top:26px;box-shadow:0 8px 24px #12285d06}
+h2{font-size:22px}
+h3,summary{font-size:17px;font-weight:650}
+p{color:#495c7b;margin-top:5px}
+ol{margin:0;padding:0;list-style:none;counter-reset:steps}
+li{position:relative;margin-top:22px;padding-left:40px;counter-increment:steps}
+li:before{content:counter(steps);position:absolute;left:0;top:1px;width:28px;text-align:center;border-radius:50%;font:bold 14px/28px system-ui;color:#1c4ec3;background:#edf3ff}
+kbd,code{font:14px/1.6 ui-monospace,Consolas,monospace;background:#f1f4fa;padding:2px 5px;border-radius:4px;color:#243957}
+kbd{border:1px solid #d8dfeb;box-shadow:0 1px #ced7e7}
+.keys{white-space:nowrap}
+a{color:#174dc2;font-weight:600;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible{outline:3px solid #bf6b04;outline-offset:5px}
+.drag{display:inline-flex;align-items:center;max-width:100%;margin-top:12px;padding:10px 18px 10px 14px;gap:10px;background:#2054ce;color:white;border-radius:10px;text-decoration:none;cursor:grab;box-shadow:0 3px 8px #194ab425}
+.drag:hover{background:#153eaa}
+.drag:active{cursor:grabbing}
+.drag svg{flex:none;pointer-events:none}
+.start{display:inline-block;margin-top:8px}
+details{padding-block:18px}
+summary{cursor:pointer;color:#213963}
+details[open] summary{margin-bottom:12px}
+details p+p{margin-top:12px}
+footer{margin:20px 4px 0}
+@media(max-width:480px){main{padding-inline:12px}li{padding-left:33px}header{margin-inline:5px}body{font-size:15px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="mark" aria-hidden="true">译</div>
+  <div><h1>{{NAME}}</h1><small>{{HOST}}　·　非官方简体中文翻译</small></div>
+</header>
+<section>
+  <h2>用书签翻译原站</h2>
+  <p>适用于电脑端 Chrome 和 Edge。保存一次，之后在原站点书签即可。</p>
+  <ol>
+    <li>
+      <h3>显示书签栏</h3>
+      <p>若地址栏下方没有书签栏，请按 <span class="keys"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd></span>。Mac 上用 <kbd>⌘</kbd> 代替 <kbd>Ctrl</kbd>。</p>
+    </li>
+    <li>
+      <h3>把蓝色书签拖到书签栏</h3>
+      <p>按住鼠标左键拖动，到书签栏后松开。</p>
+      <a class="drag" draggable="true" href="{{BOOKMARK}}" title="按住拖到浏览器书签栏"><svg aria-hidden="true" width="14" height="20" viewBox="0 0 14 20" fill="currentColor"><circle cx="4" cy="4" r="1.5"/><circle cx="10" cy="4" r="1.5"/><circle cx="4" cy="10" r="1.5"/><circle cx="10" cy="10" r="1.5"/><circle cx="4" cy="16" r="1.5"/><circle cx="10" cy="16" r="1.5"/></svg><span>{{HOST}} 中文</span></a>
+    </li>
+    <li>
+      <h3>打开原站，点击刚保存的书签</h3>
+      <p>等网页加载后再点书签。换页后若重新显示英文，再点一次即可。刷新页面可恢复英文。</p>
+      <a class="start" target="_blank" rel="noopener noreferrer" href="{{START}}">打开原站 ↗</a>
+    </li>
+  </ol>
+</section>
+<details>
+  <summary>想自动翻译，或书签没有生效？</summary>
+  <p>可以改用本地扩展。安装后，已适配的网页加载时会自动翻译。</p>
+  <p>先<a href="{{ARCHIVE}}" download="website-zh.zip">下载翻译扩展</a>，解压至固定文件夹，保留解压后的文件。</p>
+  <p>在浏览器地址栏输入 <code>chrome://extensions</code> 或 <code>edge://extensions</code>，打开「开发者模式」，选择「加载已解压的扩展程序」，选中包含 <code>manifest.json</code> 的文件夹。</p>
+  <p>刷新原站即可使用。要恢复英文，请在扩展管理页停用扩展，再刷新原站。</p>
+</details>
+<details>
+  <summary>翻译范围和限制</summary>
+  <p>已配置 {{PAGES}} 个页面路径和 {{RULES}} 条规则。只翻译匹配的界面文字和内容，代码、用户输入和原始数据保留原文。原站改版后，部分文字可能显示英文。</p>
+  <p>翻译词库保存在本地。访问原站仍需联网，登录要求、访问权限和交互功能均由原站提供。</p>
+</details>
+<footer>仅在对应原站使用。书签和扩展任选一种，建议避免同时启用其他网页翻译工具。</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "英文网站中文化"
+  short_description: "给一个英文网址，保留原站功能并生成中文翻译书签和自动翻译扩展"
+  default_prompt: "请用 $localize-web-zh 将这个网址的原站界面和内容译成简体中文，保留交互及原始数据。"

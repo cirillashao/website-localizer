@@ -1,0 +1,22 @@
+{
+  "name": "SQLBolt 第 2 课界面示例",
+  "origin": "https://sqlbolt.com",
+  "start": "/lesson/select_queries_with_constraints",
+  "version": "1.0.0",
+  "spa": false,
+  "hashRoutes": false,
+  "exclude": [".exercise .table_and_input .sqlinput", ".query_results"],
+  "pages": {
+    "/lesson/select_queries_with_constraints": {
+      "watch": [".exercise .tasks_and_continue"],
+      "rules": [
+        [".lesson > .title", "SQL Lesson 2: Queries with constraints (Pt. 1)", "SQL 第 2 课：带条件的查询（上）"],
+        [".exercise .tasks_title .title", "Tasks", "任务"],
+        [".exercise .solution_trigger", "Solution", "参考答案"],
+        [".exercise .clear", "RESET", "重置"],
+        [".exercise a.continue", "Finish above Tasks", "完成上方任务"],
+        [".exercise a.continue", "Continue", "继续"]
+      ]
+    }
+  }
+}
